@@ -1,0 +1,36 @@
+data umum: nomorPolisi, tahunProduksi, statusServis
+(terbuka) -> tambahan data: jumlahPintu, tipeTransmisi. (mobil) jenisMesin, kapasitasTangki (motor)
+data awal: nomorPolisi, merek, tahunProduksi: harus langsung diisi, gak boleh kosong.
+
+harus menghindari penulisan ulang atribut dan methode yang sama pada class mobil dan motor.
+
+memiliki "aksi" tampilkanData() dan ubahStatusServis()
+melayani mobil dan motor
+atribut kendaraan tidak boleh diakses langsung dari luar class (tipe private)
+perubahan data statusServis melalui methode t\ertentu agar tetap valid. (menunggu, diproses, selesai)
+
+jawaban Quiz1:
+
+1. class yang dibutuhkan sistem adalah: 1. main 2. base class, yang berisi kendaraan, tipe kendaraan, data kendaraan.
+alasan:
+    a. class main dibutuhkan untuk merangkap semua base class (menjadi class induk)  juga menjadi tempat untuk menampilkan/displayinfo melalui data yang ditarik dari base class
+    b. base class digunakan sebagai class turunan yang merangkup jenis dan tipe kendaraan, serta termasuk ke dalam private atau tidaknya. 
+2. 
+    a. atribut yang masuk ke dalam class induk: adalah atribut umum, yang berisi displayinfo dari data base class. contoh mobil.displayInfo(); 
+   kendaraan mobil = new mobil (nomorPolisi: "xxxx",merek: "hyundai", tahunProduksi: 2016, statusServis: "aktif")
+    b. atribut yang masuk ke dalam class turunan: kendaraan, data kendaraan.
+3. cara kerja constructor pada objek kendaraan agar selalu memiliki data yang valid saat dibuat adalah dengan cara mengumpulkan jenis atribut kendaraan dalam satu code, contoh: kendaraan mobil = new mobil (nomorPolisi: "xxxx",merek: "hyundai", tahunProduksi: 2016, statusServis: "aktif")
+4. enkapsulasi diterapkan agar tidak adanya perubahan data pada statusServis, dengan cara membungkus dengan private dan .
+5. inheritage tepat digunakan karena memudahkan dalam pemanggilan data untuk ditampilkan dan juga validasi nilai yang sebelumnya telah ditentukan berupa "menunggu", "diproses", atau "selesai".
+6. a. contoh objek nyata dari class mobil dan motor:
+    b. jelaskan nilai atribut yang dimiliki objek:
+            6a. public kendaraan (String merek, String jumlahPintu, String tipeTransmisi, String statusServis, int nomorPolisi, int tahunProduksi) {
+                    this.merek = merek;
+                    this.jumlahpintu = jumlahPintu;
+                    this.tipeTransmisi = tipeTransmisi;
+                    this.statusServis = statusServis;
+                    this.nomorPolisi = nomorPolisi;
+                    this.tahunProduksi = tahunProduksi;
+            }
+            6b. nilai atribut yang dimiliki objek adalah String dan int, String digunakan untuk objek yang berupa penamaan dan int digunakan untuk objek yang berupa nomor
+
